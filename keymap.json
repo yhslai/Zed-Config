@@ -61,6 +61,13 @@
       "tab": "editor::GoToHunk",
       "shift-tab": "editor::GoToPreviousHunk"
     }
+  },
+  {
+    "context": "Editor && vim_mode == normal",
+    "bindings": {
+      "tab": "editor::MoveToStartOfNextExcerpt",
+      "shift-tab": "editor::MoveToEndOfPreviousExcerpt"
+    }
   }
 
 ]
