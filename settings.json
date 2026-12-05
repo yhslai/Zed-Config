@@ -7,6 +7,7 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "completion_menu_item_kind": "off",
   "completions": {
     "words_min_length": 2,
   },
@@ -81,6 +82,7 @@
       "editor.indent_guide": "#3b4048ff",
       "editor.indent_guide_active": "#606368ff",
       "players": [{ "cursor": "#528bffff", "selection": "#404859ff" }],
+      "accents": ["#678aabff", "#b36b95ff", "#429976ff", "#7c903fff"],
       "syntax": {
         "keyword": { "color": "#d55fdeff" },
         "string": { "color": "#89ca78ff" },
