@@ -20,7 +20,7 @@
   },
   "auto_signature_help": false,
   "show_signature_help_after_edits": true,
-  "format_on_save": "on",
+  "format_on_save": "off",
   "ensure_final_newline_on_save": true,
   "remove_trailing_whitespace_on_save": false,
   "git_panel": {
@@ -97,6 +97,11 @@
         "variable": { "color": "#bbbbbbff" },
         "variable.parameter": { "color": "#d19a66ff" },
       },
+    },
+  },
+  "languages": {
+    "CSharp": {
+      "use_on_type_format": false,
     },
   },
   "lsp": {
