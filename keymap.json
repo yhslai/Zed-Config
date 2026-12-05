@@ -77,6 +77,12 @@
       "alt-b": "vim::PreviousSubwordStart",
       "alt-e": "vim::NextSubwordEnd"
     }
+  },
+  {
+    "context": "vim_mode == visual",
+    "bindings": {
+      "shift-s": ["vim::PushAddSurrounds", {}]
+    }
   }
 
 ]
