@@ -22,6 +22,7 @@
     "context": "vim_mode == insert",
     "bindings": {
       "ctrl-v": "editor::Paste",
+      "ctrl-k": "editor::ShowSignatureHelp",
     }
   },
   {
@@ -67,6 +68,14 @@
     "bindings": {
       "tab": "editor::MoveToStartOfNextExcerpt",
       "shift-tab": "editor::MoveToEndOfPreviousExcerpt"
+    }
+  },
+  {
+    "context": "VimControl && !menu",
+    "bindings": {
+      "alt-w": "vim::NextSubwordStart",
+      "alt-b": "vim::PreviousSubwordStart",
+      "alt-e": "vim::NextSubwordEnd"
     }
   }
 
