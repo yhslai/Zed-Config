@@ -110,10 +110,10 @@
     }
   },
   {
-    // Close the completion list without leaving insert mode
+    // Swap the completion list for signature help, staying in insert mode
     "context": "Editor && vim_mode == insert && showing_completions",
     "bindings": {
-      "escape": "editor::Cancel"
+      "escape": ["action::Sequence", ["editor::Cancel", "editor::ShowSignatureHelp"]]
     }
   }
 
