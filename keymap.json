@@ -96,6 +96,18 @@
     "bindings": {
       "= =": ["action::Sequence", ["vim::ToggleVisualLine", "editor::FormatSelections", "vim::SwitchToNormalMode"]]
     }
+  },
+  {
+    "context": "Editor && vim_mode == normal",
+    "bindings": {
+      "ctrl-c": "editor::Copy"
+    }
+  },
+  {
+    "context": "Editor && vim_mode == visual",
+    "bindings": {
+      "ctrl-c": ["action::Sequence", ["editor::Copy", "vim::SwitchToNormalMode"]]
+    }
   }
 
 ]
