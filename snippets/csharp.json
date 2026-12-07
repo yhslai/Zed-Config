@@ -1,0 +1,94 @@
+{
+	"readonly record struct": {
+		"prefix": "rrs",
+		"body": "public readonly record struct ${1:Name}(${2:int X});$0"
+	},
+	"record struct": {
+		"prefix": "rs",
+		"body": "public record struct ${1:Name}(${2:int X});$0"
+	},
+	"sealed record": {
+		"prefix": "rec",
+		"body": "public sealed record ${1:Name}(${2:string Id});$0"
+	},
+	"implicit operator": {
+		"prefix": "impop",
+		"body": "public static implicit operator ${1:Target}(${2:Source} ${3:value}) => ${0:new($3)};"
+	},
+	"explicit operator": {
+		"prefix": "expop",
+		"body": "public static explicit operator ${1:Target}(${2:Source} ${3:value}) => ${0:new($3)};"
+	},
+	"binary operator": {
+		"prefix": "binop",
+		"body": "public static ${1:T} operator ${2:+}(${1:T} a, ${1:T} b) => $0;"
+	},
+	"static class": {
+		"prefix": "sc",
+		"body": ["public static class ${1:Name} {", "\t$0", "}"]
+	},
+	"sealed class": {
+		"prefix": "scls",
+		"body": ["public sealed class ${1:Name} {", "\t$0", "}"]
+	},
+	"public static method": {
+		"prefix": "psm",
+		"body": ["public static ${1:void} ${2:Name}($3) {", "\t$0", "}"]
+	},
+	"public static expression method": {
+		"prefix": "pse",
+		"body": "public static ${1:int} ${2:Name}($3) => $0;"
+	},
+	"extension method": {
+		"prefix": "extm",
+		"body": "public static ${1:T} ${2:Name}(this ${3:Source} ${4:self}) => $0;"
+	},
+	"get-only property": {
+		"prefix": "pg",
+		"body": "public ${1:int} ${2:Name} { get; }$0"
+	},
+	"init property": {
+		"prefix": "pi",
+		"body": "public ${1:int} ${2:Name} { get; init; }$0"
+	},
+	"required init property": {
+		"prefix": "pri",
+		"body": "public required ${1:int} ${2:Name} { get; init; }$0"
+	},
+	"readonly field": {
+		"prefix": "rof",
+		"body": "readonly ${1:int} ${2:name};$0"
+	},
+	"LibraryImport binding": {
+		"prefix": "limp",
+		"body": [
+			"[LibraryImport(\"${1:SDL3}\", EntryPoint = \"${2:SDL_Func}\")]",
+			"public static partial ${3:void} ${4:Func}($5);$0"
+		]
+	},
+	"LibraryImport bool return": {
+		"prefix": "limpb",
+		"body": [
+			"[LibraryImport(\"${1:SDL3}\", EntryPoint = \"${2:SDL_Func}\")]",
+			"[return: MarshalAs(UnmanagedType.U1)]",
+			"public static partial bool ${3:Func}($4);$0"
+		]
+	},
+	"sequential struct layout": {
+		"prefix": "seq",
+		"body": "[StructLayout(LayoutKind.Sequential)]$0"
+	},
+	"unmanaged callback": {
+		"prefix": "uco",
+		"body": [
+			"[UnmanagedCallersOnly(CallConvs = [typeof(CallConvCdecl)])]",
+			"static ${1:int} ${2:Callback}($3) {",
+			"\t$0",
+			"}"
+		]
+	},
+	"fixed block": {
+		"prefix": "fix",
+		"body": ["fixed (${1:byte}* ${2:p} = ${3:span}) {", "\t$0", "}"]
+	}
+}

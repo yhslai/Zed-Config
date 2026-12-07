@@ -15,6 +15,23 @@
   "proxy": "",
   "show_edit_predictions": true,
   "edit_predictions": {
+    "provider": "copilot",
+    "disabled_globs": [
+      "**/natc_kb/tutorials/**",
+      // When tutorial labs opened as their own project
+      "**/Exercises/**",
+      // Zed's defaults, kept so secret files stay excluded
+      "**/.env*",
+      "**/*.pem",
+      "**/*.key",
+      "**/*.cert",
+      "**/*.crt",
+      "**/.dev.vars",
+      "**/secrets.yml",
+    ],
+    "open_ai_compatible_api": {
+      "api_url": ""
+    },
     "zed": {
       "prediction_debounce": 75,
     },

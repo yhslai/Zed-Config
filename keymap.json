@@ -83,6 +83,19 @@
     "bindings": {
       "shift-s": ["vim::PushAddSurrounds", {}]
     }
+  },
+  {
+    // Use the language server's formatter instead of tree-sitter auto-indent
+    "context": "Editor && vim_mode == visual",
+    "bindings": {
+      "=": ["action::Sequence", ["editor::FormatSelections", "vim::SwitchToNormalMode"]]
+    }
+  },
+  {
+    "context": "Editor && vim_mode == normal",
+    "bindings": {
+      "= =": ["action::Sequence", ["vim::ToggleVisualLine", "editor::FormatSelections", "vim::SwitchToNormalMode"]]
+    }
   }
 
 ]
