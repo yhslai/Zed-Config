@@ -108,6 +108,13 @@
     "bindings": {
       "ctrl-c": ["action::Sequence", ["editor::Copy", "vim::SwitchToNormalMode"]]
     }
+  },
+  {
+    // Close the completion list without leaving insert mode
+    "context": "Editor && vim_mode == insert && showing_completions",
+    "bindings": {
+      "escape": "editor::Cancel"
+    }
   }
 
 ]
