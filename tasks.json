@@ -1,0 +1,23 @@
+// kmdoc look-up task (template: knowmore/kmdoc/zed/tasks.example.json). kmdoc must be on PATH (install.ps1).
+[
+  {
+    "label": "kmdoc: look up",
+    "command": "kmdoc",
+    "args": [
+      "guess",
+      "--file", "${ZED_FILE:}",
+      "--row", "${ZED_ROW:0}",
+      "--col", "${ZED_COLUMN:0}",
+      "--selection", "${ZED_SELECTED_TEXT:}"
+    ],
+    "use_new_terminal": false,
+    "allow_concurrent_runs": true,
+    "reveal": "never",
+    "hide": "always",
+    "show_summary": false,
+    "show_command": false,
+    "save": "none",
+    // cmd starts in ~10 ms; the default (PowerShell + profile) takes ~700 ms.
+    "shell": { "program": "cmd" }
+  }
+]

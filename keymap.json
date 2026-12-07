@@ -115,6 +115,13 @@
     "bindings": {
       "escape": ["action::Sequence", ["editor::Cancel", "editor::ShowSignatureHelp"]]
     }
+  },
+  {
+    // kmdoc: look up the identifier under the cursor (F1 = command palette is unbound above)
+    "context": "Editor",
+    "bindings": {
+      "f1": ["task::Spawn", { "task_name": "kmdoc: look up" }]
+    }
   }
 
 ]
