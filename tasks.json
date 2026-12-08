@@ -19,5 +19,19 @@
     "save": "none",
     // cmd starts in ~10 ms; the default (PowerShell + profile) takes ~700 ms.
     "shell": { "program": "cmd" }
+  },
+  {
+    // All uncommitted changes (text, images, binaries) as one folder compare in WinMerge; bound to `g f` in the git panel.
+    "label": "difftool",
+    "command": "git",
+    "args": ["difftool", "--dir-diff", "-y"],
+    "use_new_terminal": false,
+    "allow_concurrent_runs": true,
+    "reveal": "never",
+    "hide": "always",
+    "show_summary": false,
+    "show_command": false,
+    "save": "none",
+    "shell": { "program": "cmd" }
   }
 ]

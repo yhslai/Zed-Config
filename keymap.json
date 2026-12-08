@@ -141,6 +141,13 @@
     "bindings": {
       "ctrl-f4": ["terminal::SendKeystroke", "ctrl-w"]
     }
+  },
+  {
+    // External diff (WinMerge) for every format; Enter or double-click still opens Zed's own diff
+    "context": "GitPanel",
+    "bindings": {
+      "g f": ["task::Spawn", { "task_name": "difftool" }]
+    }
   }
 
 ]
