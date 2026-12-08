@@ -122,6 +122,25 @@
     "bindings": {
       "f1": ["task::Spawn", { "task_name": "kmdoc: look up" }]
     }
+  },
+  {
+    // AutoHotkey turns a physical Ctrl+W into Ctrl+F4 (CapsLock+W stays Vim's Ctrl+W)
+    "context": "Pane",
+    "bindings": {
+      "ctrl-f4": "pane::CloseActiveItem"
+    }
+  },
+  {
+    "context": "Editor && vim_mode == insert",
+    "bindings": {
+      "ctrl-f4": "editor::DeleteToPreviousWordStart"
+    }
+  },
+  {
+    "context": "Terminal",
+    "bindings": {
+      "ctrl-f4": ["terminal::SendKeystroke", "ctrl-w"]
+    }
   }
 
 ]
