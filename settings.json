@@ -135,5 +135,13 @@
         "includePaths": ["H:/Assets/Assets_3D/HoudiniScripts/ko/vex/include"],
       },
     },
+    "roslyn": {
+      "settings": {
+        "csharp|background_analysis": {
+          "dotnet_compiler_diagnostics_scope": "fullSolution",
+          "dotnet_analyzer_diagnostics_scope": "openFiles",
+        },
+      },
+    },
   },
 }
