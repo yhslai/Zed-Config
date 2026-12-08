@@ -90,5 +90,17 @@
 	"fixed block": {
 		"prefix": "fix",
 		"body": ["fixed (${1:byte}* ${2:p} = ${3:span}) {", "\t$0", "}"]
+	},
+	"doc summary": {
+		"prefix": "///",
+		"body": ["/// <summary>", "/// $1", "/// </summary>"]
+	},
+	"doc param": {
+		"prefix": "///p",
+		"body": "/// <param name=\"$1\">$2</param>"
+	},
+	"doc returns": {
+		"prefix": "///r",
+		"body": "/// <returns>$1</returns>"
 	}
 }
