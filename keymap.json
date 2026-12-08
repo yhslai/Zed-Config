@@ -137,6 +137,13 @@
     }
   },
   {
+    // Ctrl+P opens the file finder unless a completion list is open (then it moves up one item)
+    "context": "Editor && vim_mode == insert && !showing_completions",
+    "bindings": {
+      "ctrl-p": "file_finder::Toggle"
+    }
+  },
+  {
     "context": "Terminal",
     "bindings": {
       "ctrl-f4": ["terminal::SendKeystroke", "ctrl-w"]
