@@ -58,6 +58,12 @@
   "project_panel": {
     "dock": "left",
   },
+  // Replaces Zed's defaults, so they are repeated before bin/ and obj/
+  "file_scan_exclusions": [
+    "**/.git", "**/.svn", "**/.hg", "**/.jj", "**/CVS",
+    "**/.DS_Store", "**/Thumbs.db", "**/.classpath", "**/.settings",
+    "**/bin", "**/obj",
+  ],
   "autosave": "on_focus_change",
   "session": {
     "trust_all_worktrees": true,
