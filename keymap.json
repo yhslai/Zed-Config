@@ -50,6 +50,15 @@
     }
   },
   {
+    // Ctrl+O is Vim's jump back in the editor, so Open File takes Open Folder's global chord
+    "unbind": {
+      "ctrl-k ctrl-o": "workspace::Open"
+    },
+    "bindings": {
+      "ctrl-k ctrl-o": "workspace::OpenFiles"
+    }
+  },
+  {
     "context": "ProjectSearchView > Editor && vim_mode == normal",
     "bindings": {
       "tab": "search::SelectNextMatch",
